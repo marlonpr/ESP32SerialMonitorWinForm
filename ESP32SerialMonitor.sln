@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ESP32SerialMonitor", "ESP32SerialMonitor\ESP32SerialMonitor.csproj", "{DA6158E6-A353-433D-9D53-61D6051C8CE9}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "ESP32SerialMonitorInstaller", "ESP32SerialMonitorInstaller\ESP32SerialMonitorInstaller.vdproj", "{F407B4C1-910D-6174-DE0D-BBD5DDDACF65}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DA6158E6-A353-433D-9D53-61D6051C8CE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA6158E6-A353-433D-9D53-61D6051C8CE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA6158E6-A353-433D-9D53-61D6051C8CE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA6158E6-A353-433D-9D53-61D6051C8CE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F407B4C1-910D-6174-DE0D-BBD5DDDACF65}.Debug|Any CPU.ActiveCfg = Debug
+		{F407B4C1-910D-6174-DE0D-BBD5DDDACF65}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2F80B979-02F4-402D-8710-D22CF23D6473}
+	EndGlobalSection
+EndGlobal

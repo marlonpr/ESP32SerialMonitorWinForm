@@ -1,0 +1,7 @@
+C:\Publish\ESP32SerialMonitor\ESP32SerialMonitor.pdb
+C:\Publish\ESP32SerialMonitor\D3DCompiler_47_cor3.dll
+C:\Publish\ESP32SerialMonitor\PenImc_cor3.dll
+C:\Publish\ESP32SerialMonitor\PresentationNative_cor3.dll
+C:\Publish\ESP32SerialMonitor\vcruntime140_cor3.dll
+C:\Publish\ESP32SerialMonitor\wpfgfx_cor3.dll
+C:\Publish\ESP32SerialMonitor\ESP32SerialMonitor.exe
