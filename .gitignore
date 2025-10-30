@@ -1,0 +1,63 @@
+## Ignore Visual Studio build files, user data, and packages
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]emp/
+TestResults/
+*.obj
+*.exe
+*.dll
+*.pdb
+*.cache
+*.ilk
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.rsuser
+*.sln.docstates
+*.vcxproj.user
+.vs/
+
+# Publish output
+publish/
+[Pp]ublish/
+[Cc]ache/
+[Cc]overage/
+
+# Generated files
+*.generated.cs
+*.designer.cs
+*.g.i.cs
+
+# Backup & packages
+*.bak
+*.tmp
+*.old
+*.zip
+*.tar
+*.gz
+packages/
+*.nupkg
+
+# Installer outputs
+*.msi
+*.exe
+*.Setup/
+SetupProject/
+
+# IDE folders
+.idea/
+.vscode/
+
+# Optional: ignore config secrets
+appsettings*.json
+secrets.json
+
+# OS files
+Thumbs.db
+.DS_Store
+ehthumbs.db
