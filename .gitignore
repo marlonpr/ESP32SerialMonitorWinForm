@@ -61,3 +61,23 @@ secrets.json
 Thumbs.db
 .DS_Store
 ehthumbs.db
+
+
+# Ignore build outputs
+[Bb]in/
+[Oo]bj/
+*.msi
+*.exe
+*.dll
+*.pdb
+publish/
+.vs/
+
+# Build & publish outputs
+bin/
+obj/
+publish/
+.vs/
+*.msi
+*.exe
+*.pdb
