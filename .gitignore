@@ -81,3 +81,14 @@ publish/
 *.msi
 *.exe
 *.pdb
+
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+.vs/
+*.exe
+*.dll
+*.pdb
+*.msi
